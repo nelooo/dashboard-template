@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Intensive English Training</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <h1>🎅 Christmas Intensive English Training 🎄</h1>
+            <p>Welcome, Recruit! Are you ready to earn your Christmas present?</p>
+            <p>You must pass 5 challenges to prove your English skills.</p>
+            <button id="start-btn" class="btn">Start Training</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen hidden">
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+            <h2 id="challenge-title">Challenge 1</h2>
+            <p id="question-text">Question goes here...</p>
+
+            <div id="input-container">
+                <input type="text" id="answer-input" placeholder="Type your answer here..." autocomplete="off">
+                <div id="options-container" class="hidden"></div>
+            </div>
+
+            <p id="feedback" class="hidden"></p>
+
+            <button id="submit-btn" class="btn">Submit Answer</button>
+            <button id="next-btn" class="btn hidden">Next Challenge</button>
+        </div>
+
+        <!-- Final Screen -->
+        <div id="final-screen" class="screen hidden">
+            <h1>🎉 Mission Accomplished! 🎁</h1>
+            <p>You have successfully completed the training.</p>
+            <p>Click the button below to retrieve your present.</p>
+            <a href="present.pdf" target="_blank" class="btn pdf-btn">Download Present (PDF)</a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
